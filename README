@@ -1,0 +1,10 @@
+# Vale de bastidores | Rowan
+Aplicación de escritorio para la generación y administración de vales de bastidores Rowan.
+
+## Descargas
+
+Las versiones disponibles se encuentran en la sección [Releases](https://github.com/marlajim/rowan-vales-releases/releases).
+
+## Actualizaciones
+
+La aplicación utiliza el sistema de actualizaciones automáticas de Electron.
